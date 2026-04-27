@@ -1,0 +1,7 @@
+nome,email,idade,cidade,status_qualidade
+Maria Oliveira,maria.oliveira#email.com,28,Rio de Janeiro,email_invalido
+Carlos Souza,carlos.souza@example.com,,Belo Horizonte,campo_nulo
+João Silva,joao.silva@exemplo.com,34,São Paulo,duplicado_removido
+Ana Paula,ana.paula@example.com,22,,campo_nulo
+Pedro Lima,<na>,40,Curitiba,email_invalido
+FERNANDO COSTA,fernando.costa@example,45,Salvador,email_invalido
